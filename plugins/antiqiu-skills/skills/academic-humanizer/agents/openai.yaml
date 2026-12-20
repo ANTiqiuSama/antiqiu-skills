@@ -1,4 +1,4 @@
 interface:
   display_name: "Academic Humanizer"
-  short_description: "Polish AI-assisted academic prose and proposals"
-  default_prompt: "Use $academic-humanizer to improve this academic text while keeping numbers, results, and citations unchanged."
+  short_description: "Polish reports and papers in the author's own voice"
+  default_prompt: "Use $academic-humanizer to polish this text in my own voice, keeping the evidence, numbers, equations, citations and formatting intact."

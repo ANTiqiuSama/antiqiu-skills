@@ -2,7 +2,9 @@
 
 个人 Agent Skills 集合，覆盖科研、写作、设计、逆向分析、知乎和 Agent 协作。
 
-当前插件共 **26 个 Skill**，版本 **1.6.0**：2026-10-16 从本机用户级目录同步的 16 个、仓库原有的 7 个，以及 1.6.0 新增的 3 个 Claude 风格设计 Skill。1.6.0 用 Claude 风格设计 Skill 取代了 `apple-design-skill`，删除了被 `team` 覆盖的 `native-hybrid-agents`，并删除了 `herdr-orchestrator`，多 Agent 协作统一走 `team`。同步保留正文、脚本、参考材料、模板、图片和许可证，不收录系统 Skill、插件缓存、Python 缓存或本机账号配置。
+当前插件共 **26 个 Skill**，版本 **1.6.1**。本次更新了 `academic-humanizer`，以 Humanizer 5.0.0 为基础，增加了课程报告、论文和专业文稿的编辑指引。两个示例均为虚构。其他 25 个 Skill 不变。
+
+插件包含 16 个本机同步的技能、7 个仓库原有技能和 3 个 Claude 风格设计技能。1.6.0 版用设计技能取代了 `apple-design-skill`，将 `native-hybrid-agents` 和 `herdr-orchestrator` 的多 Agent 协作入口统一到 `team`。同步范围不含系统技能、插件缓存、Python 缓存和本机账号配置。
 
 ## Claude 风格设计 Skills（1.6.0）
 
@@ -20,7 +22,7 @@
 
 | Skill | 用途 |
 | --- | --- |
-| [academic-humanizer](plugins/antiqiu-skills/skills/academic-humanizer/SKILL.md) | 学术与专业文本润色，保留事实、数字、引用和作者声音 |
+| [academic-humanizer](plugins/antiqiu-skills/skills/academic-humanizer/SKILL.md) | 按作者原有文风润色课程报告、论文和专业文本，保留证据强度、公式与引用 |
 | [apply-design-typography-standards](plugins/antiqiu-skills/skills/apply-design-typography-standards/SKILL.md) | 中英文排版与设计规范检查 |
 | [audit-research-release](plugins/antiqiu-skills/skills/audit-research-release/SKILL.md) | 只读审查研究材料、证据和发布条件 |
 | [build-project-wiki](plugins/antiqiu-skills/skills/build-project-wiki/SKILL.md) | 基于源码证据建立、维护和查询项目 Wiki |
